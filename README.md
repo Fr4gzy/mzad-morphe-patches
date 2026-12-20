@@ -19,3 +19,4 @@ Local builds need a GitHub token with `read:packages` in `gradle.properties` (`g
 - The patch matches the `isSilverAd` flag (the app's "Featured" badge). `T()` (star) and `U()` (VIP) are noted in `HideFeaturedListings.java` if you want to hide those too.
 - If a page of results is entirely featured, the app may stop loading further pages. Scroll again or refresh.
 
+
